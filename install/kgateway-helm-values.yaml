@@ -1,0 +1,4 @@
+agentGateway:
+  enabled: false
+controller:
+  logLevel: info
